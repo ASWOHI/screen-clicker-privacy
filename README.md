@@ -1,0 +1,1 @@
+# screen-clicker-privacy
